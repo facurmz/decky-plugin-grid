@@ -1,10 +1,14 @@
-<div align="center">
-<img src="thumb.png">
+# decky-grid
 
-[![Crowdin](https://badges.crowdin.net/decky-steamgriddb/localized.svg)](https://crowdin.com/project/decky-steamgriddb) [![Discord](https://img.shields.io/discord/488621078302949377?color=5865F2\&label=discord)](https://discord.gg/bnSVJrz) [![License](https://img.shields.io/badge/license-GPL--3.0--or--later-informational)](LICENSE) ![Decky Loader](https://img.shields.io/badge/dynamic/json?url=https://plugins.deckbrew.xyz/plugins?query=SteamGridDB&query=$[:1].downloads&suffix=%20installs&label=decky&color=3ea6a3)
-</div>
+**An unofficial fork of [SteamGridDB for Decky Loader](https://github.com/SteamGridDB/decky-steamgriddb) by Jozen Blue Martinez, with contributions from Travis Lane (Tormak) and the [original contributors](https://github.com/SteamGridDB/decky-steamgriddb/graphs/contributors).** Thanks to the [testers and translators](#credits) who helped make the plugin available worldwide.
 
-<h1 align="center">SteamGridDB plugin for Decky Loader</h1>
+[facurmz](https://github.com/facurmz/decky-grid) maintains this fork under the original [GPL-3.0-or-later license](LICENSE). Decky still identifies the plugin as **SteamGridDB**.
+
+## What changed
+
+- On Home or in the Library, open the context menu for a single game and choose **Manage → Change Artwork...**. The command appears once, just after **Mark as Private** when that entry is available, or at the end if Steam provides no privacy entry.
+- Quick Access keeps the settings and removes the quick guide, translation credits panel and social links.
+- Artwork style filters and the Back and Save prompts now support translated labels. This fork updates both Latin American and European Spanish.
 
 Easily browse and manage Steam artwork from SteamGridDB or your local files from within gaming mode.
 
@@ -21,30 +25,20 @@ Easily browse and manage Steam artwork from SteamGridDB or your local files from
 - Change capsule type of recently played game.
 
 ## Installation
-1. Install [Decky Loader](https://wiki.deckbrew.xyz/en/user-guide/install)
-2. Open the Quick Access menu
-3. Open the Plugins Browser <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/store-light.svg">
-    <source media="(prefers-color-scheme: light)" srcset="docs/store-dark.svg">
-    <img height="16px" alt="Store" src="docs/store-dark.svg">
-    </picture>
-4. Find SteamGridDB then press "Install"
 
-## Usage
-Select "Change Artwork..." from a game context menu.  
+The Decky store listing installs the original plugin. This fork shares its identity, so the two versions cannot be installed side by side as separate plugins.
 
-You can access the menu by focusing on a game in your library and pressing <picture><source media="(prefers-color-scheme: dark)" srcset="docs/start-light.svg"><source media="(prefers-color-scheme: light)" srcset="docs/start-dark.svg"><img height="16px" alt="Start" src="docs/start-dark.svg"></picture>.  
-Or by using the <picture><source media="(prefers-color-scheme: dark)" srcset="docs/menucog-light.svg"><source media="(prefers-color-scheme: light)" srcset="docs/menucog-dark.svg"><img height="16px" alt="Cog" src="docs/menucog-dark.svg"></picture> button on a game page.
+To build from source, clone [facurmz/decky-grid](https://github.com/facurmz/decky-grid), then run `pnpm install --frozen-lockfile` and `pnpm build` in the repository. The compiled frontend goes into `dist/`.
 
-<img src="docs/gamecontextmenu.png" height="300px">  
+## Credits
 
-# Credits
 **Early Testing:** Emenesu, Mr. Mendelli  
 **Development Help:** [SDH Discord](https://discord.gg/ZU74G2NJzk)  
-**Localisation:**
-https://crowdin.com/project/decky-steamgriddb
-| Language | Translators | ![total progress](https://badges.crowdin.net/decky-steamgriddb/localized.svg) |
-| - | - | -: |
+
+[Original translation project](https://crowdin.com/project/decky-steamgriddb)
+
+| Language | Translators |
+| - | - |
 | **Čeština** | zenobit, theczechczech |
 | **Dansk** | Jakob Frank Mogensen |
 | **Deutsch** | Kurikuo, benutzer_artur7, Anja, FL0W, Remirax, LittleFreak, 'bignutty, Tom Taylor |
@@ -69,7 +63,3 @@ https://crowdin.com/project/decky-steamgriddb
 | **日本語** | Nes, Hogman |
 | **正體中文** | mingyc |
 | **简体中文** | zhzy0077, XHXIAIEIN, simon3000 |
-
-## Completion Chart
-[![Completion Chart](https://badges.awesome-crowdin.com/translation-14343274-548275.png)](https://badges.awesome-crowdin.com/translation-14343274-548275.png)
-[Full size](https://badges.awesome-crowdin.com/translation-14343274-548275.png)

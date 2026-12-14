@@ -15,7 +15,7 @@
     "prepare": "husky install",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "repository": "github:SteamGridDB/decky-steamgriddb",
+  "repository": "github:facurmz/decky-grid",
   "keywords": [
     "decky",
     "plugin",
@@ -46,9 +46,9 @@
   ],
   "license": "GPL-3.0-or-later",
   "bugs": {
-    "url": "https://github.com/SteamGridDB/decky-steamgriddb/issues"
+    "url": "https://github.com/facurmz/decky-grid/issues"
   },
-  "homepage": "https://github.com/SteamGridDB/decky-steamgriddb#readme",
+  "homepage": "https://github.com/facurmz/decky-grid#readme",
   "devDependencies": {
     "@commitlint/cli": "^17.8.1",
     "@commitlint/config-conventional": "^17.8.1",
