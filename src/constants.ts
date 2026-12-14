@@ -18,11 +18,11 @@ export const SGDB_ASSET_TYPE_READABLE: Record<SGDBAssetType, string> = {
 
 const gridStyles = {
   options: [
-    { label: 'Alternate', value: 'alternate' },
-    { label: 'White Logo', value: 'white_logo' },
-    { label: 'No Logo', value: 'no_logo' },
-    { label: 'Blurred', value: 'blurred' },
-    { label: 'Minimal', value: 'material' },
+    { label: t('LABEL_FILTER_STYLE_ALTERNATE', 'Alternate'), value: 'alternate' },
+    { label: t('LABEL_FILTER_STYLE_WHITE_LOGO', 'White Logo'), value: 'white_logo' },
+    { label: t('LABEL_FILTER_STYLE_NO_LOGO', 'No Logo'), value: 'no_logo' },
+    { label: t('LABEL_FILTER_STYLE_BLURRED', 'Blurred'), value: 'blurred' },
+    { label: t('LABEL_FILTER_STYLE_MINIMAL', 'Minimal'), value: 'material' },
   ],
   default: ['alternate', 'white_logo', 'no_logo', 'blurred', 'material'],
 };
@@ -32,25 +32,25 @@ export const STYLES = {
   grid_l: gridStyles,
   hero: {
     options: [
-      { label: 'Alternate', value: 'alternate' },
-      { label: 'Blurred', value: 'blurred' },
-      { label: 'Minimal', value: 'material' },
+      { label: t('LABEL_FILTER_STYLE_ALTERNATE', 'Alternate'), value: 'alternate' },
+      { label: t('LABEL_FILTER_STYLE_BLURRED', 'Blurred'), value: 'blurred' },
+      { label: t('LABEL_FILTER_STYLE_MINIMAL', 'Minimal'), value: 'material' },
     ],
     default: ['alternate', 'blurred', 'material'],
   },
   logo: {
     options: [
-      { label: 'Official', value: 'official' },
-      { label: 'White', value: 'white' },
-      { label: 'Black', value: 'black' },
-      { label: 'Custom', value: 'custom' },
+      { label: t('LABEL_FILTER_STYLE_OFFICIAL', 'Official'), value: 'official' },
+      { label: t('LABEL_FILTER_STYLE_WHITE', 'White'), value: 'white' },
+      { label: t('LABEL_FILTER_STYLE_BLACK', 'Black'), value: 'black' },
+      { label: t('LABEL_FILTER_STYLE_CUSTOM', 'Custom'), value: 'custom' },
     ],
     default: ['official', 'white', 'black', 'custom'],
   },
   icon: {
     options: [
-      { label: 'Official', value: 'official' },
-      { label: 'Custom', value: 'custom' },
+      { label: t('LABEL_FILTER_STYLE_OFFICIAL', 'Official'), value: 'official' },
+      { label: t('LABEL_FILTER_STYLE_CUSTOM', 'Custom'), value: 'custom' },
     ],
     default: ['official', 'custom'],
   },

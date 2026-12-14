@@ -297,6 +297,8 @@ const LogoPositionerModal: FC<{ closeModal?: () => void, appId: number }> = ({ c
     }
   }, [overview]);
 
+  const saveLabel = t('ACTION_SAVE', 'Save');
+
   return (
     <div className="sgdb-modal sgdb-modal-logo-position">
       <Focusable
@@ -306,7 +308,7 @@ const LogoPositionerModal: FC<{ closeModal?: () => void, appId: number }> = ({ c
         onCancelButton={handleCancel}
         onCancelActionDescription={t('Button_Cancel', 'Cancel', true)}
         onActivate={handleSave}
-        onOKActionDescription={t('Button_Save', 'Save', true)}
+        onOKActionDescription={saveLabel === 'Save' ? t('Button_Save', saveLabel, true) : saveLabel}
         onSecondaryButton={handlePinPos}
         onSecondaryActionDescription={t('ACTION_CHANGE_POS_LOGO_ANCHOR_POINT', 'Change Anchor Point')}
         onOptionsButton={() => setShowBorder((x) => !x)}

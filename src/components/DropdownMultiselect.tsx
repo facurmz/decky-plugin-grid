@@ -83,10 +83,11 @@ const DropdownMultiselect: FC<{
       }}
       onClick={(evt) => {
         evt.preventDefault();
+        const backLabel = t('ACTION_BACK', 'Back');
         showContextMenu(
           <Menu
             label={label}
-            cancelText={t('Button_Back', 'Back', true)}
+            cancelText={backLabel === 'Back' ? t('Button_Back', backLabel, true) : backLabel}
           >
             <style>
               {`
